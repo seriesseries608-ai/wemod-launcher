@@ -63,6 +63,7 @@ def welcome() -> bool:
 
 def download_wemod(temp_dir: str) -> str:
     import FreeSimpleGUI as sg
+    import zipfile
 
     sg.theme("systemdefault")
 
@@ -109,6 +110,13 @@ def download_wemod(temp_dir: str) -> str:
             progress.update(perc)
 
     window.close()
+
+    # Check package is NuPkg archive.
+    if not zipfile.is_zipfile(setup_file):
+        exit_with_message("WeMod package is NOT a ZIP archive.",
+                          ("Please open an issue on the tracker,"
+                           " but check for duplicates"))
+
     return setup_file
 
 
