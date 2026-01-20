@@ -101,7 +101,7 @@ wemod-launcher will automatically update if you installed it using step 5.
 
 **Optionally**: Check out tutorials on how to use specific [WeMod Laucher features](https://github.com/DeckCheatz/wemod-launcher/wiki/Launcher-Tutorials)  
 **Like**: Check how to [Use External Launchers](https://github.com/DeckCheatz/wemod-launcher/wiki/Using-External-Launchers) (Use The WeMod Launcher outside of Steam)  
-**OR**: Check out how to [Edit The Config](https://github.com/DeckCheatz/wemod-launcher/wiki/Config-Usage)
+**OR**: Check out how to [Edit The Config](https://github.com/DeckCheatz/wemod-launche okr/wiki/Config-Usage)
 
 ## Common Issues
 
